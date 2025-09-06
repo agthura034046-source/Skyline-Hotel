@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Booking - Skyline Hotel</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="booking.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <a href="index.html" class="logo">
+  <img src="images/SkylineHotelLogo.svg" alt="Skyline Hotel Logo" />
+</a>
+  
+  <div class="burger" id="burger"><span></span><span></span><span></span></div>
+  <nav id="nav-menu">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="rooms.html">Rooms</a></li>
+      <li><a href="booking.html" class="active">Booking</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- BOOKING FORM -->
+<section class="content">
+  <h2>Book Your Stay</h2>
+  <form class="booking-form" id="bookingForm">
+    <input type="text" id="name" placeholder="Full Name" required>
+    <input type="date" id="checkin" required>
+    <input type="date" id="checkout" required>
+    <select id="room" required>
+      <option value="Standard Room">Standard Room</option>
+      <option value="Deluxe Room">Deluxe Room</option>
+      <option value="Suite">Suite</option>
+    </select>
+    <button type="submit">Confirm Booking</button>
+  </form>
+</section>
+
+<!-- POPUP -->
+<div class="popup" id="popup">
+  <div class="popup-content">
+    <p id="popupMessage"></p>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <p>📍 Bangkok, Thailand</p>
+  <p>📞 +66 094 310 4101 | ✉️ info@skylinehotel.com</p>
+</footer>
+
+<script src="script.js"></script>
+<script src="booking.js"></script>
+</body>
+</html>
